@@ -58,7 +58,7 @@ export default function ProjectsCard({ projects }: ProjectsProps) {
                     ))}
                 </ul>
 
-                <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-(--border) pt-4 text-(length:--font-sm)">
+                <div className="mt-auto flex flex-col items-center gap-3 border-t border-(--border) pt-4 text-center text-(length:--font-sm)">
                     <Link
                         href={`/projetos/${projects.slug}`}
                         className={`inline-flex items-center gap-1 font-medium text-(--primary-light) transition-colors hover:text-(--accent) ${focusRing}`}
@@ -67,6 +67,7 @@ export default function ProjectsCard({ projects }: ProjectsProps) {
                         <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
 
+                    <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
                     {projects.link && (
                         <a
                             href={projects.link}
@@ -90,6 +91,7 @@ export default function ProjectsCard({ projects }: ProjectsProps) {
                             Código
                         </a>
                     )}
+                    </div>
                 </div>
             </div>
         </motion.article>
