@@ -1,10 +1,26 @@
+export type ProjectStatus = "producao" | "desenvolvimento";
+
+export type ProjectCategory = "Full Stack" | "Landing Page" | "Sistema";
+
 export type Projects = {
-    img : string;
-    title : string;
-    projectType : string;
-    description : string;
-    bullets : string[];
-    link : string;
+    slug: string;
+    img: string;
+    imgAlt?: string;
+    title: string;
+    projectType: ProjectCategory;
+    status: ProjectStatus;
+    description: string;
+    bullets: string[];
+    link?: string;
+    github?: string;
+    featured: boolean;
+    caseStudy?: {
+        context: string;
+        challenge: string;
+        solution: string;
+        highlights: string[];
+        role: string;
+    };
 }
 
 export type ProjectsListProps = {

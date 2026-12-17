@@ -115,7 +115,7 @@ function ProjectsCarousel({ data }: ProjectsListProps) {
         >
             {carouselData.map((project: Projects, index) => (
                 <div
-                    key={`${project.title}-${index}`}
+                    key={`${project.slug}-${index}`}
                     ref={(element) => {
                         slidesRef.current[index] = element;
                     }}
@@ -133,10 +133,7 @@ function ProjectsGrid({ data }: ProjectsListProps) {
     return (
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-3">
             {data.map((project: Projects) => (
-                <div
-                    key={project.title}
-                    className="cursor-pointer"
-                >
+                <div key={project.slug}>
                     <ProjectsCard projects={project} />
                 </div>
             ))}

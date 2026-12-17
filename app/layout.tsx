@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description:
     "Transformo ideias em sites e sistemas web modernos, rápidos e profissionais. Desenvolvimento personalizado com Next.js, React, Java e Spring Boot",
 
+  metadataBase: new URL("https://lucasdutra.dev"),
+
   alternates: {
     canonical: "https://lucasdutra.dev"
   },

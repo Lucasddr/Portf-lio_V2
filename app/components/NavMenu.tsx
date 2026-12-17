@@ -17,7 +17,7 @@ export default function NavMenu({isOpen, onClose} : NavProps) {
                 <a href="#hero" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Início</a>
                 <a href="#sobre" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Sobre</a>
                 <a href="#projetos" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Projetos</a>
-                <a href="#certificados" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Certificados</a>
+                <a href="#certificados" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Certificações</a>
                 <a href="#contato" onClick={onClose} className="transition-all duration-150 hover:text-(--primary-light) hover:-translate-y-1">Contato</a>
             </div>
         </div>

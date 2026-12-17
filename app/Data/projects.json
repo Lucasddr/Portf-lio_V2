@@ -1,63 +1,160 @@
 [
     {
+        "slug": "opsire",
+        "img": "/mockFluxa.png",
+        "imgAlt": "Tela do Opsire, sistema de gestão financeira",
+        "title": "Opsire",
+        "projectType": "Full Stack",
+        "status": "producao",
+        "description": "Gestão financeira pessoal com contas, lançamentos, parcelas, cartões e dashboard. Antes se chamava Fluxa.",
+        "bullets": [
+            "Next.js",
+            "React",
+            "Java",
+            "Spring Boot",
+            "PostgreSQL"
+        ],
+        "link": "https://www.opsire.com.br",
+        "github": "https://github.com/Lucasddr/Fluxa",
+        "featured": true,
+        "caseStudy": {
+            "context": "Controle financeiro pessoal costuma ficar espalhado em planilhas e apps que não conversam entre si. O Opsire nasceu para centralizar contas, lançamentos e compras parceladas em um único painel.",
+            "challenge": "Modelar corretamente parcelas, compras no cartão e categorias sem perder a consistência dos saldos, além de garantir que uma mesma transação não seja registrada duas vezes quando a requisição é reenviada.",
+            "solution": "Backend em Java com Spring Boot e migrações versionadas com Flyway. A API expõe contas, transações, categorias e parcelas, com controle de idempotência nos lançamentos e status de parcela vencida. O frontend em Next.js consome a API e apresenta um dashboard com indicadores e gráficos.",
+            "highlights": [
+                "Autenticação com verificação de e-mail e recuperação de senha",
+                "Compras parceladas com geração e acompanhamento de parcelas",
+                "Dashboard com resumo de receitas, despesas e maiores gastos",
+                "Migrações de banco versionadas e índices para consultas por período",
+                "Idempotência nos lançamentos para evitar duplicidade"
+            ],
+            "role": "Desenvolvimento full stack: modelagem de dados, API, frontend e deploy."
+        }
+    },
+    {
+        "slug": "loja-de-roupas",
+        "img": "/loja-roupas-cover.webp",
+        "imgAlt": "Vitrine da loja de roupas",
+        "title": "Loja de Roupas",
+        "projectType": "Full Stack",
+        "status": "desenvolvimento",
+        "description": "E-commerce de moda com pagamento via Mercado Pago, retirada presencial com código de uso único, painel administrativo e editor visual da vitrine.",
+        "bullets": [
+            "Next.js",
+            "NestJS",
+            "Prisma",
+            "PostgreSQL",
+            "Mercado Pago"
+        ],
+        "featured": true,
+        "caseStudy": {
+            "context": "Lojas de roupas pequenas precisam vender online sem depender de marketplaces, com pagamento seguro e uma forma simples de o cliente retirar o pedido na loja.",
+            "challenge": "Garantir que estoque, pagamento e pedido fiquem sempre consistentes, mesmo com notificações repetidas do gateway, cliques duplicados e pedidos cancelados ou expirados.",
+            "solution": "Monorepo com a loja pública em Next.js, uma API em NestJS com Prisma e PostgreSQL e painel administrativo em /admin. O checkout usa o Checkout Pro do Mercado Pago, com webhook validado por assinatura, reconciliação automática e expiração de pedidos. A retirada é feita com código de uso único.",
+            "highlights": [
+                "Checkout com Mercado Pago e webhook com validação de assinatura",
+                "Controle de estoque com reserva e liberação conforme o pedido",
+                "Retirada presencial com código de uso único",
+                "Avisos ao cliente por WhatsApp",
+                "Painel administrativo com pedidos, categorias e produtos",
+                "Editor visual da vitrine e cabeçalhos de segurança (CSP)",
+                "Testes unitários, de integração e end-to-end"
+            ],
+            "role": "Desenvolvimento full stack no monorepo: API, loja, painel administrativo, pagamentos e testes."
+        }
+    },
+    {
+        "slug": "acaiteria",
+        "img": "/acai-cover.webp",
+        "imgAlt": "Página inicial do site da açaíteria",
+        "title": "Açaíteria Premium",
+        "projectType": "Full Stack",
+        "status": "desenvolvimento",
+        "description": "Site para açaíteria com configurador de copo, cardápio, checkout com pagamento online e painel administrativo para gerenciar o negócio.",
+        "bullets": [
+            "Next.js",
+            "React",
+            "Prisma",
+            "PostgreSQL",
+            "Mercado Pago"
+        ],
+        "featured": true,
+        "caseStudy": {
+            "context": "Açaíterias trabalham com muitas combinações de tamanhos, frutas e complementos. Um site de venda precisa mostrar isso de forma clara e deixar o cliente montar o pedido sozinho.",
+            "challenge": "Transformar as regras de montagem do copo (tamanhos, limites de complementos, combinações) em um configurador que calcule o preço corretamente e não permita pedidos inválidos.",
+            "solution": "Site em Next.js com um configurador visual de copo que aplica as regras de negócio no servidor e calcula o total com a mesma lógica no carrinho. O checkout envia o pedido para o Mercado Pago e um painel administrativo protegido por login acompanha os pedidos.",
+            "highlights": [
+                "Configurador visual de copo com regras de combinação e alertas de inconsistência",
+                "Cálculo de preço centralizado, usado no carrinho e no checkout",
+                "Checkout com Mercado Pago",
+                "Painel administrativo com login, sessões e limite de tentativas",
+                "Animações e identidade visual pensadas para celular"
+            ],
+            "role": "Desenvolvimento do site, do configurador, do checkout e do painel administrativo."
+        }
+    },
+    {
+        "slug": "verde-navalha",
         "img": "/mockVerdeNavalha.webp",
+        "imgAlt": "Mockup do site Verde Navalha",
         "title": "Verde Navalha",
         "projectType": "Landing Page",
-        "description": "Site desenvolvida para apresentar o negócio, destacar seus serviços e fortalecer sua presença digital.",
+        "status": "producao",
+        "description": "Site desenvolvido para apresentar o negócio, destacar seus serviços e fortalecer sua presença digital.",
         "bullets": [
             "HTML",
             "CSS",
             "JavaScript"
         ],
-        "link": "https://verde-navalha.vercel.app/"
+        "link": "https://verde-navalha.vercel.app/",
+        "featured": true
     },
     {
+        "slug": "bella-pelle",
         "img": "/mockBellaPelle.webp",
+        "imgAlt": "Mockup do site Bella Pelle",
         "title": "Bella Pelle",
         "projectType": "Landing Page",
+        "status": "producao",
         "description": "Site para clínica estética, com foco na apresentação dos serviços, valorização da marca e conversão de novos clientes.",
         "bullets": [
             "HTML",
             "CSS",
             "JavaScript"
         ],
-        "link": "https://bella-pelle.vercel.app/"
+        "link": "https://bella-pelle.vercel.app/",
+        "featured": false
     },
     {
+        "slug": "reurb",
         "img": "/Mockup reUrb.webp",
+        "imgAlt": "Mockup do site ReUrb",
         "title": "ReUrb",
         "projectType": "Landing Page",
-        "description": "Site para apresentar os serviços e histórico profissional do escritório, fortalecendo sua presença digital.",
+        "status": "producao",
+        "description": "Site para apresentar os serviços e o histórico profissional do escritório, fortalecendo a presença digital.",
         "bullets": [
             "HTML",
             "CSS",
             "JavaScript"
         ],
-        "link": "https://reurbjaguaruna.com"
+        "link": "https://reurbjaguaruna.com",
+        "featured": false
     },
     {
-        "img": "/mockFluxa.png",
-        "title": "Fluxa",
-        "projectType": "Full Stack",
-        "description": "Sistema de gerenciamento financeiro com autenticação, dashboard, lançamentos futuros e multiplas contas",
-        "bullets": [
-            "Next.js",
-            "React",
-            "Java"
-        ],
-        "link": "https://github.com/Lucasddr/Fluxa"
-    },
-    {
+        "slug": "landing-servicos",
         "img": "/Mockup lp.webp",
+        "imgAlt": "Mockup da landing page de serviços",
         "title": "Lucas Dutra — Serviços",
         "projectType": "Landing Page",
-        "description": "Landing page desenvolvida para apresentar serviços de desenvolvimento web, destacar diferenciais e transformar visitantes em potenciais clientes.",
+        "status": "producao",
+        "description": "Landing page para apresentar serviços de desenvolvimento web, destacar diferenciais e transformar visitantes em clientes.",
         "bullets": [
             "HTML",
             "CSS",
             "JavaScript"
         ],
-        "link": "https://servicos.lucasdutra.dev"
+        "link": "https://servicos.lucasdutra.dev",
+        "featured": false
     }
-    
 ]
