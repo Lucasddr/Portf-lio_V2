@@ -52,7 +52,7 @@ body {
 }
 
 .tech-track {
-  animation: marquee 25s linear infinite;
+  animation: marquee 38s linear infinite;
 }
 
 @keyframes pulseGlow {

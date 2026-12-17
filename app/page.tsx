@@ -281,11 +281,11 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-(--border)">
-        <div className={`${container} grid gap-10 py-14 md:grid-cols-[1.2fr_1fr_1fr]`}>
-          <div className="flex flex-col gap-4">
+        <div className={`${container} grid gap-10 py-14 text-center md:grid-cols-[1.2fr_1fr_1fr] md:text-left`}>
+          <div className="flex flex-col items-center gap-4 md:items-start">
             <span className="font-display text-(length:--font-md) font-bold">Lucas Dutra</span>
             <p className="max-w-xs text-(length:--font-sm) text-(--muted)">Desenvolvedor Full Stack.</p>
-            <div className="flex gap-2">
+            <div className="flex justify-center gap-2 md:justify-start">
               {[
                 { href: "https://github.com/Lucasddr/", label: "GitHub", Icon: FaGithub },
                 { href: "https://www.linkedin.com/in/lucasdutradev", label: "LinkedIn", Icon: FaLinkedin },
@@ -306,7 +306,7 @@ export default function Home() {
             </div>
           </div>
 
-          <nav aria-label="Rodapé" className="flex flex-col gap-3 text-(length:--font-sm)">
+          <nav aria-label="Rodapé" className="flex flex-col items-center gap-3 text-(length:--font-sm) md:items-start">
             <span className="text-(--foreground)">Navegação</span>
             <a href="#hero" className="text-(--muted) transition-colors hover:text-(--foreground)">Início</a>
             {navLinks.map((link) => (
@@ -317,7 +317,7 @@ export default function Home() {
             <Link href="/projetos" className="text-(--muted) transition-colors hover:text-(--foreground)">Todos os projetos</Link>
           </nav>
 
-          <div className="flex flex-col gap-3 text-(length:--font-sm) text-(--muted)">
+          <div className="flex flex-col items-center gap-3 text-(length:--font-sm) text-(--muted) md:items-start">
             <span className="text-(--foreground)">Contato</span>
             <p className="flex items-center gap-3">
               <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />

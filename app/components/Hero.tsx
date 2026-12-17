@@ -141,20 +141,15 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="relative border-y border-(--border)">
-        <div className="mx-auto w-full max-w-6xl px-6 py-8 md:px-8">
-          <p className="mb-5 text-(length:--font-xs) uppercase tracking-widest text-(--muted)">Tecnologias</p>
-          <div
-            className="relative w-full overflow-hidden"
-            style={{
-              maskImage: "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-              WebkitMaskImage: "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-            }}
-          >
-            <div className="tech-track flex w-max items-center gap-10 py-2">
-              <Techs />
-              <Techs />
-            </div>
+      {/* Faixa em largura total, com borda grossa e loop lento e contínuo (mesmo padrão do marquee do açaí) */}
+      <div className="overflow-hidden border-y-4 border-(--primary-dark) bg-(--surface-light) py-5" aria-hidden="true">
+        <div className="tech-track flex w-max items-center whitespace-nowrap">
+          {/* Cada cópia termina com o mesmo espaçamento, então o loop de -50% fecha sem salto */}
+          <div className="flex shrink-0 items-center gap-12 pr-12">
+            <Techs />
+          </div>
+          <div className="flex shrink-0 items-center gap-12 pr-12">
+            <Techs />
           </div>
         </div>
       </div>
