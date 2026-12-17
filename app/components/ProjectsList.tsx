@@ -109,7 +109,7 @@ function ProjectsCarousel({ data }: ProjectsListProps) {
                 </p>
 
                 <ul
-                    className={`absolute left-1/2 top-1/2 flex -translate-y-1/2 items-center ease-[cubic-bezier(.22,1,.36,1)] ${
+                    className={`absolute bottom-0 left-1/2 top-0 flex items-stretch ease-[cubic-bezier(.22,1,.36,1)] ${
                         instant ? "transition-none" : "transition-transform duration-700 motion-reduce:transition-none"
                     }`}
                     style={{
@@ -124,11 +124,11 @@ function ProjectsCarousel({ data }: ProjectsListProps) {
                                 key={`${project.slug}-${k}`}
                                 inert={!on}
                                 onClick={() => !on && setPos(k)}
-                                className={`w-[var(--w)] shrink-0 ${
+                                className={`h-full w-[var(--w)] shrink-0 ${
                                     instant ? "transition-none" : "transition duration-700 motion-reduce:transition-none"
                                 } ${on ? "scale-100 opacity-100" : "scale-90 cursor-pointer opacity-40"}`}
                             >
-                                <div className={on ? "" : "pointer-events-none"}>
+                                <div className={`h-full ${on ? "" : "pointer-events-none"}`}>
                                     <ProjectsCard projects={project} />
                                 </div>
                             </li>

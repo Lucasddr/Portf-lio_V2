@@ -245,8 +245,8 @@ export default function Home() {
         {/* CONTATO */}
         <section id="contato" className="relative scroll-mt-16 overflow-hidden border-t border-(--border) py-20 md:py-28">
           <FloatingGlow className="-bottom-40 left-1/2 h-96 w-96 -translate-x-1/2 opacity-50" />
-          <div className={`${container} relative flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between`}>
-            <Reveal className="flex max-w-xl flex-col gap-5">
+          <div className={`${container} relative flex flex-col items-center gap-8 text-center md:flex-row md:items-end md:justify-between md:text-left`}>
+            <Reveal className="flex max-w-xl flex-col items-center gap-5 md:items-start">
               <SectionLabel>Contato</SectionLabel>
               <h2 className="font-display text-(length:--font-xl) font-bold leading-tight">Tem um projeto em mente?</h2>
               <p className="text-(length:--font-md) text-(--muted)">
@@ -254,7 +254,7 @@ export default function Home() {
               </p>
             </Reveal>
 
-            <Reveal delay={0.15} className="flex flex-col gap-3 sm:flex-row">
+            <Reveal delay={0.15} className="flex flex-col items-center gap-3 sm:flex-row">
               <motion.a
                 href={WHATSAPP_URL}
                 target="_blank"
@@ -335,7 +335,7 @@ export default function Home() {
         </div>
 
         <div className="border-t border-(--border)">
-          <p className={`${container} py-6 text-(length:--font-xs) text-(--muted)`}>
+          <p className={`${container} py-6 text-center text-(length:--font-xs) text-(--muted) md:text-left`}>
             © {new Date().getFullYear()} Lucas Dutra. Todos os direitos reservados.
           </p>
         </div>
